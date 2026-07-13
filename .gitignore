@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+exoplanets.db
+uvicorn_out.log
+uvicorn_err.log
+uploads/
